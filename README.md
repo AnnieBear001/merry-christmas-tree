@@ -2,25 +2,14 @@
 
 一棵可以用手势玩、点开挂饰拆盲盒的发光粒子圣诞树。
 
-- 线上地址：<https://merry.anniebear.xyz>
-- 仓库：<https://github.com/AnnieBear001/merry-christmas-tree>
+## 使用
 
-## 部署
+直接打开 `index.html` 即可离线观看；也可以把这一个文件单独发给朋友，照片、音乐和粒子引擎都已经内嵌。
 
-这个仓库只包含构建好的单文件页面：
+## 文件
 
-- `index.html` — 由本地 `build.mjs` 生成，照片、音乐、粒子引擎都已内嵌
-- `vercel.json` — Vercel 静态托管配置
+- `index.html` — 构建好的单文件页面（约 6.25 MB）
 - `robots.txt` — 不进入搜索引擎索引，链接分享不受影响
-
-更新页面时，在本地项目根目录重新运行：
-
-```bash
-node build.mjs
-cp 圣诞树.html site/index.html
-```
-
-然后提交并推送 `site/index.html`，Vercel 会自动重新部署。
 
 ## 交互
 
