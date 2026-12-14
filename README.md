@@ -11,7 +11,7 @@
 - 💼 商业授权：如需商用、为客户交付、转售或再许可，请邮件联系 **1986277713@qq.com**。
 - 📦 付费购买的是“使用/部署授权”，不是版权转让；默认不含转售权，转售需单独取得扩展授权。
 - ⚠️ 音乐、照片、装饰素材等第三方内容不在本许可范围内；商用前请确认相应权利。
-- 📄 完整条款见 [LICENSE](LICENSE)；贡献条款见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+- 📄 完整条款见 [LICENSE](LICENSE)；贡献条款见 [CONTRIBUTING.md](CONTRIBUTING.md)；第三方素材见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 Copyright © 2026 AnnieBear. All rights reserved except as expressly granted.
 
